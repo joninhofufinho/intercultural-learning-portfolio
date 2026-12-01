@@ -74,6 +74,16 @@ function TrabalhoPares() {
                 <p key={i} className={i === 0 ? "drop-cap" : ""}>{p}</p>
               ))}
             </div>
+            <div className="mt-8 aspect-video w-full overflow-hidden rounded-sm border border-border">
+              <iframe
+                className="h-full w-full"
+                src={`https://www.youtube.com/embed/${t.videoId}`}
+                title="Vídeo do trabalho a pares sobre estranhamento cultural"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+                loading="lazy"
+              />
+            </div>
 
             <h3 className="mt-12 text-2xl font-medium">Estratégias propostas</h3>
             <ol className="mt-5 grid gap-4 sm:grid-cols-3">

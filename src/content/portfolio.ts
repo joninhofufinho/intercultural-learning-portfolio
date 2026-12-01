@@ -385,10 +385,9 @@ export const trabalhoPares = {
     "Caetano, A. P., Dwyer, S., & Santos, C. (2024). Processos dialógicos na produção de narrativas interculturais e intergeracionais, no ensino superior. Revista Ciências Humanas. Dossiê Educação, Humanização e Inclusão, 25(1), 27–53.",
   sintesePdf: sinteseEstranhamentoAsset.url,
   desenvolvimento: [
-    "Partimos de um caso apresentado em aula: a Amina, 8 anos, chegou de Marrocos a meio do ano letivo e fala pouco português. A professora titular descreve-a como 'muito calada' e 'com dificuldades'.",
-    "Discutimos em conjunto de que forma a leitura de Cardoso (1996) sobre expectativas diferenciadas ajuda a perceber que o silêncio da Amina pode ser lido como um défice ou como uma fase natural de adaptação linguística.",
-    "Construímos uma proposta com três eixos: valorização da língua materna, tutoria entre pares e envolvimento da família através de um mediador cultural.",
+    "Após os elementos do grupo selecionarem uma fotografia que simbolize um estranhamento cultural, gravaram um vídeo no qual conversaram e discutiram sobre as experiências, de modo a aprofundar a sua reflexão sobre esta.",
   ],
+  videoId: "3ZiCTassBfk",
   estrategias: [
     "Cantinho das línguas na sala, com palavras em árabe, português e outras línguas da turma.",
     "Sistema de 'colega-guia' rotativo nas primeiras semanas.",
