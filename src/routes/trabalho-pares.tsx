@@ -33,6 +33,14 @@ function TrabalhoPares() {
                 <p className="mt-3 font-serif text-sm italic leading-relaxed text-foreground/85">
                   {t.referencia}
                 </p>
+                <a
+                  href={t.sintesePdf}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-5 inline-flex items-center gap-2 rounded-sm bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-deep"
+                >
+                  Síntese e Reflexão Crítica →
+                </a>
               </div>
             </figure>
           </div>

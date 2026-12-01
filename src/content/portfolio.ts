@@ -8,6 +8,7 @@ import cambridgeHandbookAsset from "@/assets/cambridge-handbook-acculturation.pn
 import sinteseSamBerryAsset from "@/assets/sintese-sam-berry.pdf.asset.json";
 import candauArtigoAsset from "@/assets/candau-2020-artigo.png.asset.json";
 import caetanoRevistaAsset from "@/assets/caetano-2024-revista.png.asset.json";
+import sinteseEstranhamentoAsset from "@/assets/reflexao-e-sintese-estrancamento.pdf.asset.json";
 
 
 export const info = {
@@ -381,6 +382,7 @@ export const trabalhoPares = {
   referenciaImagem: caetanoRevistaAsset.url,
   referencia:
     "Caetano, A. P., Dwyer, S., & Santos, C. (2024). Processos dialógicos na produção de narrativas interculturais e intergeracionais, no ensino superior. Revista Ciências Humanas. Dossiê Educação, Humanização e Inclusão, 25(1), 27–53.",
+  sintesePdf: sinteseEstranhamentoAsset.url,
   desenvolvimento: [
     "Partimos de um caso apresentado em aula: a Amina, 8 anos, chegou de Marrocos a meio do ano letivo e fala pouco português. A professora titular descreve-a como 'muito calada' e 'com dificuldades'.",
     "Discutimos em conjunto de que forma a leitura de Cardoso (1996) sobre expectativas diferenciadas ajuda a perceber que o silêncio da Amina pode ser lido como um défice ou como uma fase natural de adaptação linguística.",
