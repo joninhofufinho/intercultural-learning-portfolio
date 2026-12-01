@@ -8,6 +8,7 @@ import cambridgeHandbookAsset from "@/assets/cambridge-handbook-acculturation.pn
 import sinteseSamBerryAsset from "@/assets/sintese-sam-berry.pdf.asset.json";
 import candauArtigoAsset from "@/assets/candau-2020-artigo.png.asset.json";
 import caetanoRevistaAsset from "@/assets/caetano-2024-revista.png.asset.json";
+import caetanoMiraAsset from "@/assets/caetano-mira-2012.pdf.asset.json";
 import sinteseEstranhamentoAsset from "@/assets/reflexao-e-sintese-estrancamento.pdf.asset.json";
 
 
@@ -398,25 +399,29 @@ export const trabalhoPares = {
 };
 
 export const trabalhoPesquisa = {
-  titulo: "Acolher alunos migrantes no 1.º ciclo: práticas e desafios em escolas de Lisboa",
-  data: "novembro de 2026",
+  titulo: "Contributos da comunicação não-verbal na integração social, cultural e educativa de imigrantes numa perspetiva de multiculturalidade",
+  data: "Estudo de caso · Caetano & Mira (2012)",
+  pdf: caetanoMiraAsset.url,
   pergunta:
-    "Que práticas de acolhimento são utilizadas por professores do 1.º ciclo com alunos recém-chegados de outros países, e como são percecionadas pelos próprios professores?",
+    "Será que a comunicação não-verbal contribui — ou não — para a integração de imigrantes em contexto educativo e social multicultural? E de que forma?",
   metodologia: [
-    { etapa: "Revisão de literatura", texto: "Leitura de documentos normativos (Perfil dos Alunos, PLNM) e de autores da UC." },
-    { etapa: "Entrevistas", texto: "Três entrevistas semiestruturadas a professoras de escolas do concelho de Lisboa." },
-    { etapa: "Análise", texto: "Análise de conteúdo temática, com categorias emergentes." },
+    { etapa: "Abordagem qualitativa", texto: "Estudo de caso multicasos, descritivo e indutivo, de inspiração microetnográfica: importam as palavras e os significados, não os números." },
+    { etapa: "Contexto e participantes", texto: "Onze adultos imigrantes do Leste da Europa (Bulgária, Ucrânia, Roménia, Arménia e Moldávia), com cerca de 45 anos, num curso pós-laboral do programa «Português para Todos», em Samora Correia." },
+    { etapa: "Recolha e análise", texto: "Entrevistas gravadas e transcritas e observação direta registada em caderno de notas, seguidas de análise de conteúdo por categorias (contributos positivos e negativos)." },
   ],
   resultados: [
-    "As professoras valorizam o acolhimento afetivo, mas sentem falta de formação específica.",
-    "O Português Língua Não Materna (PLNM) é visto como essencial, mas com poucas horas disponíveis.",
-    "A relação com as famílias é apontada como o maior desafio, sobretudo pela barreira linguística.",
+    "Diagramas e imagens funcionam como contributos positivos, facilitando o entendimento tanto na sala de aula como no dia a dia.",
+    "Os gestos ilustradores, que acompanham a fala, ajudam a esclarecer e a completar a mensagem.",
+    "Os emblemas (gestos simbólicos) que não são comuns às duas culturas geram confusão — por exemplo, nas despedidas.",
+    "O tempo dedicado às refeições favorece a convivência; já os atrasos habituais dos portugueses causam estranheza.",
+    "O volume de voz elevado dos portugueses chega a ser interpretado como zanga, até os imigrantes perceberem que é o tom comum da conversa.",
   ],
   conclusao:
-    "A pesquisa confirmou a distância entre o discurso intercultural e as condições reais das escolas. Ficou clara a importância de redes de apoio — mediadores, associações locais e trabalho colaborativo entre docentes.",
+    "A comunicação não-verbal tem contributos positivos e negativos para a integração destes imigrantes. Os negativos nascem sobretudo das diferenças culturais, mas são rapidamente ultrapassados através de um processo de aculturação, deixando de ser um obstáculo à integração.",
   referencias: [
-    "Direção-Geral da Educação. (2017). Perfil dos alunos à saída da escolaridade obrigatória. Ministério da Educação.",
-    "Peres, A. N. (2000). Educação intercultural: Utopia ou realidade? Profedições.",
+    "Caetano, S. V., & Mira, A. R. (2012). Contributos da comunicação não-verbal na integração social, cultural e educativa de imigrantes numa perspetiva de multiculturalidade – um estudo de caso. Universidade de Évora.",
+    "Hall, E. T. (1994). A linguagem silenciosa. Relógio d'Água.",
+    "Bogdan, R., & Biklen, S. (1994). Investigação qualitativa em educação. Porto Editora.",
   ],
 };
 

@@ -4,7 +4,7 @@ import { SectionBody, SectionHero, SectionPager, sectionHead } from "@/component
 
 export const Route = createFileRoute("/trabalho-pesquisa")({
   head: () =>
-    sectionHead("Trabalho de Pesquisa", "Pesquisa individual sobre práticas de acolhimento de alunos migrantes no 1.º ciclo em Lisboa."),
+    sectionHead("Trabalho de Pesquisa", "Comunicação não-verbal e integração de imigrantes numa perspetiva de multiculturalidade."),
   component: TrabalhoPesquisa,
 });
 
@@ -13,12 +13,13 @@ function TrabalhoPesquisa() {
     <>
       <SectionHero
         path="/trabalho-pesquisa"
-        lead="Uma investigação individual que partiu de uma pergunta concreta e procurou ouvir quem está todos os dias na sala de aula."
+        lead="Um estudo de caso sobre a forma como gestos, olhares, tempos e tons de voz ajudam — ou dificultam — a integração de quem chega de outra cultura."
         imageAlt="Mesa de pesquisa com mapa antigo, lupa, fichas e artigos"
       />
       <SectionBody>
         <h2 className="max-w-4xl text-4xl font-medium leading-tight sm:text-5xl">{t.titulo}</h2>
         <p className="mt-3 kicker text-muted-foreground">{t.data}</p>
+        <a href={t.pdf} target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-sm bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-deep">Ler o estudo (PDF) →</a>
 
         <div className="mt-12 border-y-2 border-foreground py-8">
           <p className="kicker text-primary">Pergunta de partida</p>
