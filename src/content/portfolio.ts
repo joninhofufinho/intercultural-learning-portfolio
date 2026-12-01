@@ -393,8 +393,7 @@ export const trabalhoPares = {
     "Sistema de 'colega-guia' rotativo nas primeiras semanas.",
     "Reunião com a família mediada, num horário compatível.",
   ],
-  aprendizagens:
-    "Trabalhar a pares obrigou-nos a negociar perspetivas: o meu colega tinha uma visão mais centrada na língua, eu na relação. A proposta final ficou mais rica por integrar as duas.",
+  aprendizagens: "\n",
 };
 
 export const trabalhoPesquisa = {
