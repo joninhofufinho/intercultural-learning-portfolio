@@ -97,9 +97,11 @@ function TrabalhoPares() {
 
             <div className="mt-12 rounded-sm bg-secondary p-8">
               <p className="kicker text-secondary-foreground">O que aprendemos a dois</p>
-              <p className="mt-3 font-serif text-xl italic leading-relaxed text-secondary-foreground">
-                {t.aprendizagens}
-              </p>
+              {t.aprendizagens.map((p, i) => (
+                <p key={i} className="mt-3 font-serif text-xl italic leading-relaxed text-secondary-foreground">
+                  {p}
+                </p>
+              ))}
             </div>
           </article>
         </div>

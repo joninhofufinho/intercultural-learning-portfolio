@@ -393,7 +393,10 @@ export const trabalhoPares = {
     "Sistema de 'colega-guia' rotativo nas primeiras semanas.",
     "Reunião com a família mediada, num horário compatível.",
   ],
-  aprendizagens: "\n",
+  aprendizagens: [
+    "Apercebemo-nos que ambas as experiências resultaram duma expectativa pré-formulada, do confronto entre aquilo que conhecíamos e que esperávamos encontrar e aquilo que efetivamente encontrámos, e que esta sensação é pessoal.",
+    "No final, surgiram ainda questões como a globalização e a aculturação; Preconceito ou não? Quais os limites? De que forma é que o estranhamento é visto por gerações diferentes.",
+  ],
 };
 
 export const trabalhoPesquisa = {
