@@ -29,6 +29,7 @@ function TrabalhoPares() {
             <figure className="lg:col-span-4">
               <div className="border-l-2 border-primary bg-card p-6 shadow-paper">
                 <figcaption className="kicker text-muted-foreground">Leitura de partida</figcaption>
+                <img src={t.referenciaImagem} alt="Capa da Revista Ciências Humanas com o artigo de Caetano, Dwyer e Santos (2024)" className="mt-4 w-full rounded-sm border border-border" loading="lazy" />
                 <p className="mt-3 font-serif text-sm italic leading-relaxed text-foreground/85">
                   {t.referencia}
                 </p>

@@ -7,6 +7,7 @@ import teoriaDaEducacaoPaginasAsset from "@/assets/teoria-da-educacao-paginas.pn
 import cambridgeHandbookAsset from "@/assets/cambridge-handbook-acculturation.png.asset.json";
 import sinteseSamBerryAsset from "@/assets/sintese-sam-berry.pdf.asset.json";
 import candauArtigoAsset from "@/assets/candau-2020-artigo.png.asset.json";
+import caetanoRevistaAsset from "@/assets/caetano-2024-revista.png.asset.json";
 
 
 export const info = {
@@ -377,6 +378,7 @@ export const trabalhoPares = {
   data: "outubro de 2026",
   objetivo:
     "Com este trabalho pretende-se desenvolver a capacidade de observação e de análise e interpretação de contextos e situações onde as problemáticas da diversidade, multiculturalidade e mediação sejam relevantes e cujas experiências associadas causam estranhamento.",
+  referenciaImagem: caetanoRevistaAsset.url,
   referencia:
     "Caetano, A. P., Dwyer, S., & Santos, C. (2024). Processos dialógicos na produção de narrativas interculturais e intergeracionais, no ensino superior. Revista Ciências Humanas. Dossiê Educação, Humanização e Inclusão, 25(1), 27–53.",
   desenvolvimento: [
