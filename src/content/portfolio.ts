@@ -380,6 +380,8 @@ export const trabalhoPares = {
   elementos: ["Joni Freitas", "Patrícia Almeida "],
   data: "Setembro/Outubro de 2026",
   objetivo: "\n",
+  objetivoFicha:
+    "Com este trabalho pretende-se desenvolver a capacidade de observação e de análise e interpretação de contextos e situações onde as problemáticas da diversidade, multiculturalidade e mediação sejam relevantes e cujas experiências associadas causam estranhamento.",
   referenciaImagem: caetanoRevistaAsset.url,
   referencia:
     "Caetano, A. P., Dwyer, S., & Santos, C. (2024). Processos dialógicos na produção de narrativas interculturais e intergeracionais, no ensino superior. Revista Ciências Humanas. Dossiê Educação, Humanização e Inclusão, 25(1), 27–53.",

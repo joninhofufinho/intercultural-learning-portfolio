@@ -62,7 +62,7 @@ function TrabalhoPares() {
                 </div>
                 <div>
                   <dt className="kicker text-primary">Objetivo</dt>
-                  <dd className="mt-1 leading-relaxed">{t.objetivo}</dd>
+                  <dd className="mt-1 leading-relaxed">{t.objetivoFicha}</dd>
                 </div>
               </dl>
             </div>
