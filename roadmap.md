@@ -23,3 +23,4 @@
 - [ ] Aguarda Joni: texto real do Trabalho a Pares (desenvolvimento, estratégias, aprendizagem a dois) — por agora mantém-se o texto inventado
 - [x] Introdução do Trabalho a Pares movida para debaixo do título da secção
 - [x] Botão «Síntese e Reflexão Crítica» com o PDF da síntese/reflexão, debaixo da Leitura de partida
+- Trabalho a Pares: frase + tabela de comparação debaixo do vídeo

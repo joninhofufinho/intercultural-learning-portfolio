@@ -85,6 +85,28 @@ function TrabalhoPares() {
               />
             </div>
 
+            <p className="mt-10 text-lg leading-relaxed">{t.comparacaoIntro}</p>
+            <div className="mt-6 overflow-x-auto rounded-sm border border-border">
+              <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                <thead className="bg-secondary text-secondary-foreground">
+                  <tr>
+                    {t.comparacao.colunas.map((c) => (
+                      <th key={c} scope="col" className="p-4 align-bottom font-semibold">{c}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {t.comparacao.linhas.map(([aspeto, joni, patricia]) => (
+                    <tr key={aspeto} className="border-t border-border align-top">
+                      <th scope="row" className="w-40 p-4 font-semibold text-primary">{aspeto}</th>
+                      <td className="p-4 leading-relaxed">{joni}</td>
+                      <td className="p-4 leading-relaxed">{patricia}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
             <h3 className="mt-12 text-2xl font-medium">Estratégias propostas</h3>
             <ol className="mt-5 grid gap-4 sm:grid-cols-3">
               {t.estrategias.map((e, i) => (
