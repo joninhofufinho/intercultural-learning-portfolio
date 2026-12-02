@@ -9,6 +9,7 @@ import sinteseSamBerryAsset from "@/assets/sintese-sam-berry.pdf.asset.json";
 import candauArtigoAsset from "@/assets/candau-2020-artigo.png.asset.json";
 import caetanoRevistaAsset from "@/assets/caetano-2024-revista.png.asset.json";
 import caetanoMiraAsset from "@/assets/caetano-mira-2012.pdf.asset.json";
+import sinopseParesAsset from "@/assets/sinopse-trabalho-pares.pdf.asset.json";
 import sinteseEstranhamentoAsset from "@/assets/reflexao-e-sintese-estrancamento.pdf.asset.json";
 
 
@@ -384,6 +385,7 @@ export const trabalhoPares = {
   referencia:
     "Caetano, A. P., Dwyer, S., & Santos, C. (2024). Processos dialógicos na produção de narrativas interculturais e intergeracionais, no ensino superior. Revista Ciências Humanas. Dossiê Educação, Humanização e Inclusão, 25(1), 27–53.",
   sintesePdf: sinteseEstranhamentoAsset.url,
+  sinopsePdf: sinopseParesAsset.url,
   desenvolvimento: [
     "Para este trabalho, os elementos do grupo escolheram uma foto representativa de uma experiência pessoal de estranhamento cultural. Após selecionarem uma fotografia que simbolize um estranhamento cultural, gravaram um vídeo no qual conversaram e discutiram sobre as experiências, de modo a aprofundar a sua reflexão sobre esta.",
   ],
@@ -403,11 +405,6 @@ export const trabalhoPares = {
       ["Temas emergentes", "Globalização, influência digital, assimilação cultural, aculturação, substituição ou adaptação de práticas locais, diferença entre gerações.", "Variação linguística, legitimidade académica, relações de poder entre variantes do português, diversidade cultural e resistência à diferença."],
     ] as [string, string, string][],
   },
-  estrategias: [
-    "Cantinho das línguas na sala, com palavras em árabe, português e outras línguas da turma.",
-    "Sistema de 'colega-guia' rotativo nas primeiras semanas.",
-    "Reunião com a família mediada, num horário compatível.",
-  ],
   aprendizagens: [
     "Apercebemo-nos que ambas as experiências resultaram duma expectativa pré-formulada, do confronto entre aquilo que conhecíamos e que esperávamos encontrar e aquilo que efetivamente encontrámos, e que esta sensação é pessoal.",
     "No final, surgiram ainda questões: Quem define o que é legítimo e que práticas ou variantes são valorizadas?, Preconceito ou não? Quais os limites? De que forma é que o estranhamento é visto por gerações diferentes?",

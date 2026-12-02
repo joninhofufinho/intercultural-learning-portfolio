@@ -107,15 +107,14 @@ function TrabalhoPares() {
               </table>
             </div>
 
-            <h3 className="mt-12 text-2xl font-medium">Estratégias propostas</h3>
-            <ol className="mt-5 grid gap-4 sm:grid-cols-3">
-              {t.estrategias.map((e, i) => (
-                <li key={e} className="rounded-sm border border-border p-5">
-                  <span className="font-serif text-3xl italic text-primary">{i + 1}</span>
-                  <p className="mt-2 text-sm leading-relaxed">{e}</p>
-                </li>
-              ))}
-            </ol>
+            <a
+              href={t.sinopsePdf}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-12 inline-flex items-center gap-2 rounded-sm bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-deep"
+            >
+              Sinopse completa →
+            </a>
 
             <div className="mt-12 rounded-sm bg-secondary p-8">
               <p className="kicker text-secondary-foreground">O que aprendemos a dois</p>
