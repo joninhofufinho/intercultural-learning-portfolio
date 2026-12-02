@@ -410,7 +410,7 @@ export const trabalhoPares = {
   ],
   aprendizagens: [
     "Apercebemo-nos que ambas as experiências resultaram duma expectativa pré-formulada, do confronto entre aquilo que conhecíamos e que esperávamos encontrar e aquilo que efetivamente encontrámos, e que esta sensação é pessoal.",
-    "No final, surgiram ainda questões como a globalização e a aculturação; Preconceito ou não? Quais os limites? De que forma é que o estranhamento é visto por gerações diferentes.",
+    "No final, surgiram ainda questões: Quem define o que é legítimo e que práticas ou variantes são valorizadas?, Preconceito ou não? Quais os limites? De que forma é que o estranhamento é visto por gerações diferentes?",
   ],
 };
 
