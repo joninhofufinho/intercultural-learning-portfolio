@@ -385,7 +385,7 @@ export const trabalhoPares = {
     "Caetano, A. P., Dwyer, S., & Santos, C. (2024). Processos dialógicos na produção de narrativas interculturais e intergeracionais, no ensino superior. Revista Ciências Humanas. Dossiê Educação, Humanização e Inclusão, 25(1), 27–53.",
   sintesePdf: sinteseEstranhamentoAsset.url,
   desenvolvimento: [
-    "Após os elementos do grupo selecionarem uma fotografia que simbolize um estranhamento cultural, gravaram um vídeo no qual conversaram e discutiram sobre as experiências, de modo a aprofundar a sua reflexão sobre esta.",
+    "Para este trabalho, os elementos do grupo escolheram uma foto representativa de uma experiência pessoal de estranhamento cultural. Após selecionarem uma fotografia que simbolize um estranhamento cultural, gravaram um vídeo no qual conversaram e discutiram sobre as experiências, de modo a aprofundar a sua reflexão sobre esta.",
   ],
   videoId: "3ZiCTassBfk",
   comparacaoIntro:
