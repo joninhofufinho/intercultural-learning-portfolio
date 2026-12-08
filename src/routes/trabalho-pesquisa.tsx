@@ -105,7 +105,7 @@ function TrabalhoPesquisa() {
 
         <div className="mt-6 rounded-sm bg-secondary p-8 text-secondary-foreground">
           <p className="kicker opacity-75">Subtema do meu grupo</p>
-          <p className="mt-3 max-w-4xl font-serif text-2xl italic leading-snug">{t.subtema}</p>
+          <p className="mt-3 max-w-4xl leading-relaxed">{t.subtema}</p>
           <p className="mt-4 kicker opacity-75">{t.grupo}</p>
         </div>
 
