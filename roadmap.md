@@ -31,3 +31,4 @@
 - [x] Blocos do guião de entrevista e do subtema passados para azul-céu
 - [x] Letra do subtema igual à das perguntas do guião
 - [x] Reflexão de Sam & Berry (Leitura 2) adicionada às Leituras
+- [x] Reflexão crítica e notas sobre a metodologia adicionadas ao final do Trabalho de Grupo

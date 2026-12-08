@@ -73,6 +73,35 @@ function TrabalhoGrupo() {
             </ul>
           </div>
         </div>
+
+        <section aria-labelledby="reflexao-grupo" className="mt-16 border-t-2 border-foreground pt-10">
+          <p id="reflexao-grupo" className="kicker text-primary">
+            {t.reflexao.titulo}
+          </p>
+          <div className="prose-editorial mt-6 max-w-3xl">
+            {t.reflexao.blocos.map((p, i) => (
+              <p key={i} className={i === 0 ? "drop-cap" : ""}>
+                {p}
+              </p>
+            ))}
+          </div>
+          <p className="mt-8 max-w-3xl border-l-2 border-primary bg-card p-6 font-serif text-xl italic leading-relaxed text-foreground">
+            {t.reflexao.fecho}
+          </p>
+        </section>
+
+        <section aria-labelledby="notas-metodologia" className="mt-14">
+          <p id="notas-metodologia" className="kicker text-primary">
+            {t.notasMetodologia.titulo}
+          </p>
+          <div className="prose-editorial mt-6 max-w-3xl">
+            {t.notasMetodologia.blocos.map((p, i) => (
+              <p key={i}>
+                {p}
+              </p>
+            ))}
+          </div>
+        </section>
       </SectionBody>
       <SectionPager path="/trabalho-grupo" />
     </>
