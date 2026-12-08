@@ -91,7 +91,7 @@ export const sections: {
     to: "/trabalho-grupo",
     numero: "04",
     titulo: "Trabalho de Grupo",
-    resumo: "Projeto colaborativo: uma proposta de atividade intercultural para a sala de aula.",
+    resumo: "Estudo de caso sobre comunicação não-verbal e integração de imigrantes numa perspetiva de multiculturalidade.",
   },
   {
     to: "/reflexao",
@@ -464,28 +464,46 @@ export const trabalhoPesquisa = {
       itens: [],
     },
   ] as FasePesquisa[],
-  referencia:
-    "Caetano, S. V., & Mira, A. R. (2012). Contributos da comunicação não-verbal na integração social, cultural e educativa de imigrantes numa perspetiva de multiculturalidade – um estudo de caso. Universidade de Évora.",
-  pdf: caetanoMiraAsset.url,
 };
 
 export const trabalhoGrupo = {
-  titulo: "Mapa das nossas histórias",
-  subtitulo: "Proposta de projeto intercultural para uma turma do 3.º ano",
-  elementos: ["Joni Freitas", "Colega 2", "Colega 3", "Colega 4"],
-  data: "novembro de 2026",
-  descricao: [
-    "O grupo desenhou um projeto de quatro semanas em que cada aluno investiga a história da sua família — de onde vieram, que línguas falam, que tradições guardam — e a partilha num grande mapa coletivo da turma.",
-    "A proposta foi analisada à luz das cinco dimensões de Banks (2016), garantindo que não se ficava pela integração de conteúdos, mas chegava à redução do preconceito e à transformação da cultura escolar.",
+  titulo:
+    "Contributos da comunicação não-verbal na integração social, cultural e educativa de imigrantes numa perspetiva de multiculturalidade",
+  subtitulo: "Estudo de caso · Caetano & Mira (2012)",
+  pdf: caetanoMiraAsset.url,
+  pergunta:
+    "Será que a comunicação não-verbal contribui — ou não — para a integração de imigrantes em contexto educativo e social multicultural? E de que forma?",
+  metodologia: [
+    {
+      etapa: "Abordagem qualitativa",
+      texto:
+        "Estudo de caso multicasos, descritivo e indutivo, de inspiração microetnográfica: importam as palavras e os significados, não os números.",
+    },
+    {
+      etapa: "Contexto e participantes",
+      texto:
+        "Onze adultos imigrantes do Leste da Europa (Bulgária, Ucrânia, Roménia, Arménia e Moldávia), com cerca de 45 anos, num curso pós-laboral do programa «Português para Todos», em Samora Correia.",
+    },
+    {
+      etapa: "Recolha e análise",
+      texto:
+        "Entrevistas gravadas e transcritas e observação direta registada em caderno de notas, seguidas de análise de conteúdo por categorias (contributos positivos e negativos).",
+    },
   ],
-  fases: [
-    { semana: "Semana 1", titulo: "Quem sou eu?", texto: "Autorretratos e partilha de nomes e o seu significado." },
-    { semana: "Semana 2", titulo: "De onde vimos", texto: "Entrevista a um familiar e recolha de objetos com história." },
-    { semana: "Semana 3", titulo: "O nosso mapa", texto: "Construção do mapa coletivo com fios que ligam lugares e pessoas." },
-    { semana: "Semana 4", titulo: "Abrir a porta", texto: "Exposição aberta às famílias, com contos em várias línguas." },
+  resultados: [
+    "Diagramas e imagens funcionam como contributos positivos, facilitando o entendimento tanto na sala de aula como no dia a dia.",
+    "Os gestos ilustradores, que acompanham a fala, ajudam a esclarecer e a completar a mensagem.",
+    "Os emblemas (gestos simbólicos) que não são comuns às duas culturas geram confusão — por exemplo, nas despedidas.",
+    "O tempo dedicado às refeições favorece a convivência; já os atrasos habituais dos portugueses causam estranheza.",
+    "O volume de voz elevado dos portugueses chega a ser interpretado como zanga, até os imigrantes perceberem que é o tom comum da conversa.",
   ],
-  papel:
-    "Fui responsável pela fundamentação teórica e pela articulação com as Aprendizagens Essenciais de Estudo do Meio.",
+  conclusao:
+    "A comunicação não-verbal tem contributos positivos e negativos para a integração destes imigrantes. Os negativos nascem sobretudo das diferenças culturais, mas são rapidamente ultrapassados através de um processo de aculturação, deixando de ser um obstáculo à integração.",
+  referencias: [
+    "Caetano, S. V., & Mira, A. R. (2012). Contributos da comunicação não-verbal na integração social, cultural e educativa de imigrantes numa perspetiva de multiculturalidade – um estudo de caso. Universidade de Évora.",
+    "Hall, E. T. (1994). A linguagem silenciosa. Relógio d'Água.",
+    "Bogdan, R., & Biklen, S. (1994). Investigação qualitativa em educação. Porto Editora.",
+  ],
 };
 
 export const reflexao = {

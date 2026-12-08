@@ -102,18 +102,6 @@ function TrabalhoPesquisa() {
           <p className="mt-4 kicker opacity-75">{t.grupo}</p>
         </div>
 
-        <div className="mt-12 rounded-sm bg-secondary p-8">
-          <p className="kicker text-secondary-foreground">Referência</p>
-          <p className="mt-3 max-w-3xl leading-relaxed text-secondary-foreground">{t.referencia}</p>
-          <a
-            href={t.pdf}
-            target="_blank"
-            rel="noreferrer"
-            className="mt-5 inline-flex items-center gap-2 rounded-sm bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-deep"
-          >
-            Ler o estudo (PDF) →
-          </a>
-        </div>
       </SectionBody>
 
       <SectionPager path="/trabalho-pesquisa" />

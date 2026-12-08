@@ -25,3 +25,4 @@
 - [x] Botão «Síntese e Reflexão Crítica» com o PDF da síntese/reflexão, debaixo da Leitura de partida
 - Trabalho a Pares: frase + tabela de comparação debaixo do vídeo
 - [x] Trabalho de Pesquisa preenchido com o Projeto Colibri: tema, subtemas, título, objetivos, metodologia e 4 fases
+- [x] Estudo de Caetano & Mira (2012) movido da página Trabalho de Pesquisa para a página Trabalho de Grupo
