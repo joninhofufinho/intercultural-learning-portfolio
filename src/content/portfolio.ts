@@ -278,6 +278,31 @@ export const leituras: Leitura[] = [
     capa: cambridgeHandbookAsset.url,
     pdf: sinteseSamBerryAsset.url,
     ideias: [],
+    reflexao: {
+      titulo: "Reflexão",
+      blocos: [
+        {
+          tipo: "p",
+          texto:
+            "A forma como os autores apresentam a integração, através de quatro estratégias de aculturação, pode transmitir a ideia de que os indivíduos têm liberdade para escolher como pretendem relacionar-se com a sociedade de acolhimento. No entanto, esta escolha nem sempre depende da sua vontade, uma vez que existem fatores externos que podem dificultar esse processo, como o racismo, a discriminação, as desigualdades económicas e as próprias políticas migratórias. É também importante considerar que nem todas as sociedades acolhem a diversidade cultural da mesma forma. Por exemplo, o Canadá apresenta uma política de multiculturalismo que procura valorizar as diferentes culturas, enquanto o Japão tem uma sociedade tradicionalmente mais homogénea, onde a adaptação aos costumes e normas culturais dominantes tende a ser mais valorizada.",
+        },
+        {
+          tipo: "p",
+          texto:
+            "A distinção entre adaptação psicológica e sociocultural, na minha perspetiva, é algo muito relevante. A primeira relaciona-se com o bem-estar psicológico e emocional do indivíduo, enquanto a segunda diz respeito à sua participação num determinado contexto social e cultural. Por exemplo, uma pessoa imigrante pode sentir-se emocionalmente bem, segura e satisfeita com a sua vida no país de acolhimento mas continuar a enfrentar dificuldades em comunicar, encontrar emprego ou participar nas atividades da comunidade. Do mesmo modo que uma pessoa pode conseguir integrar-se nas atividades sociais, aprender a língua e estabelecer relações com outras pessoas, mas continuar a sentir solidão, ansiedade ou dificuldades emocionais. Esta distinção permite compreender que um indivíduo pode conseguir adaptar-se a exigências práticas sem necessariamente se sentir emocionalmente integrado.",
+        },
+        {
+          tipo: "p",
+          texto:
+            "Os grupos dominantes dispõem, na maioria dos casos, de maior poder para determinar quais os comportamentos, valores e práticas considerados socialmente aceitáveis. Deste modo, importa questionar até que ponto existe uma verdadeira influência recíproca quando uma das culturas possui maior legitimidade e poder social do que a outra.",
+        },
+        {
+          tipo: "p",
+          texto:
+            "Esta questão é particularmente importante no contexto educativo. A escola constitui um espaço de contacto intercultural, mas também pode reproduzir desigualdades quando considera a cultura dominante como referência universal e desvaloriza os conhecimentos de outros contextos culturais.",
+        },
+      ],
+    },
   },
   {
     sessao: "Leitura 3",

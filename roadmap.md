@@ -30,3 +30,4 @@
 - [x] Guião de entrevista transcrevido da imagem e colocado debaixo da 3.ª fase na página Trabalho de Pesquisa
 - [x] Blocos do guião de entrevista e do subtema passados para azul-céu
 - [x] Letra do subtema igual à das perguntas do guião
+- [x] Reflexão de Sam & Berry (Leitura 2) adicionada às Leituras
