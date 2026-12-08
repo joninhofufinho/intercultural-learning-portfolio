@@ -85,7 +85,7 @@ export const sections: {
     to: "/trabalho-pesquisa",
     numero: "03",
     titulo: "Trabalho de Pesquisa",
-    resumo: "Investigação individual sobre práticas de inclusão de alunos migrantes.",
+    resumo: "Projeto Colibri: investigação participativa sobre interculturalidade e inclusão no IE-ULisboa.",
   },
   {
     to: "/trabalho-grupo",
@@ -412,31 +412,61 @@ export const trabalhoPares = {
   ],
 };
 
+export type FasePesquisa = {
+  numero: string;
+  titulo: string;
+  texto: string;
+  itens: string[];
+};
+
 export const trabalhoPesquisa = {
-  titulo: "Contributos da comunicação não-verbal na integração social, cultural e educativa de imigrantes numa perspetiva de multiculturalidade",
-  data: "Estudo de caso · Caetano & Mira (2012)",
-  pdf: caetanoMiraAsset.url,
-  pergunta:
-    "Será que a comunicação não-verbal contribui — ou não — para a integração de imigrantes em contexto educativo e social multicultural? E de que forma?",
-  metodologia: [
-    { etapa: "Abordagem qualitativa", texto: "Estudo de caso multicasos, descritivo e indutivo, de inspiração microetnográfica: importam as palavras e os significados, não os números." },
-    { etapa: "Contexto e participantes", texto: "Onze adultos imigrantes do Leste da Europa (Bulgária, Ucrânia, Roménia, Arménia e Moldávia), com cerca de 45 anos, num curso pós-laboral do programa «Português para Todos», em Samora Correia." },
-    { etapa: "Recolha e análise", texto: "Entrevistas gravadas e transcritas e observação direta registada em caderno de notas, seguidas de análise de conteúdo por categorias (contributos positivos e negativos)." },
+  tema: "Interculturalidade e Inclusão no Instituto de Educação, ULisboa",
+  subtemas: "Definidos pelos grupos/pares.",
+  titulo: "Projeto Colibri",
+  grupo: "Joni Freitas & Patrícia Almeida",
+  objetivos: [
+    "Contribuir para a compreensão e desenvolvimento da interculturalidade e inclusão no IE-ULisboa.",
+    "Refletir sobre os processos participativos de investigação realizados e aprendizagens daí decorrentes, do ponto de vista da interculturalidade e inclusão educativa.",
   ],
-  resultados: [
-    "Diagramas e imagens funcionam como contributos positivos, facilitando o entendimento tanto na sala de aula como no dia a dia.",
-    "Os gestos ilustradores, que acompanham a fala, ajudam a esclarecer e a completar a mensagem.",
-    "Os emblemas (gestos simbólicos) que não são comuns às duas culturas geram confusão — por exemplo, nas despedidas.",
-    "O tempo dedicado às refeições favorece a convivência; já os atrasos habituais dos portugueses causam estranheza.",
-    "O volume de voz elevado dos portugueses chega a ser interpretado como zanga, até os imigrantes perceberem que é o tom comum da conversa.",
-  ],
-  conclusao:
-    "A comunicação não-verbal tem contributos positivos e negativos para a integração destes imigrantes. Os negativos nascem sobretudo das diferenças culturais, mas são rapidamente ultrapassados através de um processo de aculturação, deixando de ser um obstáculo à integração.",
-  referencias: [
+  metodologia:
+    "Investigação participativa, em pequenos grupos/pares (2/3 estudantes), com recurso a entrevistas e elicitação através de fotografias, e com a produção de storytelling como forma de apresentação de resultados.",
+  subtema:
+    "Sentimento de pertença no Instituto de Educação e Faculdade de Psicologia. Como a faculdade acolhe os alunos no seio da comunidade escolar.",
+  fases: [
+    {
+      numero: "1.ª fase",
+      titulo: "Apresentação sobre o Instituto de Educação",
+      texto:
+        "Construir uma apresentação — na forma de narrativa escrita ou visual, texto reflexivo conceptual, ou outro — focada no Instituto de Educação e que represente:",
+      itens: [
+        "indicadores de interculturalidade e inclusão;",
+        "indicadores de barreiras, dificuldades e tensões de interculturalidade e inclusão;",
+        "saberes presentes e ausentes a nível curricular e extracurricular;",
+        "propostas para desenvolver a interculturalidade e a inclusão.",
+      ],
+    },
+    {
+      numero: "2.ª fase",
+      titulo: "Definição do subtema",
+      texto: "Cada grupo define o seu subtema.",
+      itens: [],
+    },
+    {
+      numero: "3.ª fase",
+      titulo: "Guião e entrevistas",
+      texto: "Elaborar um guião e entrevistar duas pessoas.",
+      itens: [],
+    },
+    {
+      numero: "4.ª fase",
+      titulo: "Storytelling",
+      texto: "Criar um storytelling com base nas entrevistas.",
+      itens: [],
+    },
+  ] as FasePesquisa[],
+  referencia:
     "Caetano, S. V., & Mira, A. R. (2012). Contributos da comunicação não-verbal na integração social, cultural e educativa de imigrantes numa perspetiva de multiculturalidade – um estudo de caso. Universidade de Évora.",
-    "Hall, E. T. (1994). A linguagem silenciosa. Relógio d'Água.",
-    "Bogdan, R., & Biklen, S. (1994). Investigação qualitativa em educação. Porto Editora.",
-  ],
+  pdf: caetanoMiraAsset.url,
 };
 
 export const trabalhoGrupo = {

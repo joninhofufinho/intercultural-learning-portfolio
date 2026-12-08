@@ -4,7 +4,10 @@ import { SectionBody, SectionHero, SectionPager, sectionHead } from "@/component
 
 export const Route = createFileRoute("/trabalho-pesquisa")({
   head: () =>
-    sectionHead("Trabalho de Pesquisa", "Comunicação não-verbal e integração de imigrantes numa perspetiva de multiculturalidade."),
+    sectionHead(
+      "Trabalho de Pesquisa",
+      "Projeto Colibri: investigação participativa sobre interculturalidade e inclusão no Instituto de Educação da Universidade de Lisboa.",
+    ),
   component: TrabalhoPesquisa,
 });
 
@@ -13,56 +16,106 @@ function TrabalhoPesquisa() {
     <>
       <SectionHero
         path="/trabalho-pesquisa"
-        lead="Um estudo de caso sobre a forma como gestos, olhares, tempos e tons de voz ajudam — ou dificultam — a integração de quem chega de outra cultura."
+        lead={t.tema}
         imageAlt="Mesa de pesquisa com mapa antigo, lupa, fichas e artigos"
-      />
-      <SectionBody>
-        <h2 className="max-w-4xl text-4xl font-medium leading-tight sm:text-5xl">{t.titulo}</h2>
-        <p className="mt-3 kicker text-muted-foreground">{t.data}</p>
-        <a href={t.pdf} target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-sm bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-deep">Ler o estudo (PDF) →</a>
+      >
+        {/* Título, objetivos e ficha, debaixo do título da secção */}
+        <section aria-labelledby="titulo-pesquisa" className="mt-10 border-t border-border pt-8">
+          <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
+            <div className="lg:col-span-8">
+              <p className="kicker text-primary">Título</p>
+              <h2
+                id="titulo-pesquisa"
+                className="mt-3 text-3xl font-medium leading-snug text-foreground sm:text-4xl"
+              >
+                {t.titulo}
+              </h2>
 
-        <div className="mt-12 border-y-2 border-foreground py-8">
-          <p className="kicker text-primary">Pergunta de partida</p>
-          <p className="mt-3 max-w-4xl font-serif text-2xl italic leading-snug">{t.pergunta}</p>
+              <p className="kicker mt-8 text-primary">Objetivos</p>
+              <ul className="mt-3 max-w-2xl space-y-3">
+                {t.objetivos.map((o) => (
+                  <li key={o} className="flex gap-4 leading-relaxed text-muted-foreground">
+                    <span aria-hidden className="font-serif text-xl text-primary">
+                      ✦
+                    </span>
+                    <span>{o}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <aside className="lg:col-span-4">
+              <div className="border-l-2 border-primary bg-card p-6 shadow-paper">
+                <p className="kicker text-muted-foreground">Ficha do trabalho</p>
+                <dl className="mt-4 space-y-4 text-sm">
+                  <div>
+                    <dt className="kicker text-primary">Tema</dt>
+                    <dd className="mt-1 font-semibold leading-relaxed">{t.tema}</dd>
+                  </div>
+                  <div>
+                    <dt className="kicker text-primary">Subtemas</dt>
+                    <dd className="mt-1 font-semibold leading-relaxed">{t.subtemas}</dd>
+                  </div>
+                  <div>
+                    <dt className="kicker text-primary">Grupo</dt>
+                    <dd className="mt-1 font-semibold leading-relaxed">{t.grupo}</dd>
+                  </div>
+                </dl>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </SectionHero>
+
+      <SectionBody>
+        <div className="border-y-2 border-foreground py-8">
+          <p className="kicker text-primary">Metodologia</p>
+          <p className="mt-3 max-w-4xl font-serif text-2xl italic leading-snug">{t.metodologia}</p>
         </div>
 
-        <h3 className="mt-14 text-2xl font-medium">Metodologia</h3>
-        <ol className="mt-6 grid gap-8 md:grid-cols-3">
-          {t.metodologia.map((m, i) => (
-            <li key={m.etapa}>
-              <span className="kicker text-primary">Etapa {i + 1}</span>
-              <h4 className="mt-2 text-xl font-medium">{m.etapa}</h4>
-              <p className="mt-2 text-muted-foreground">{m.texto}</p>
+        <h2 className="mt-14 text-4xl font-medium">Fases do trabalho</h2>
+        <ol className="mt-6 grid gap-6 md:grid-cols-2">
+          {t.fases.map((f) => (
+            <li key={f.numero} className="h-fit rounded-sm bg-card p-6 shadow-paper">
+              <p className="kicker text-primary">{f.numero}</p>
+              <h3 className="mt-2 text-xl font-medium">{f.titulo}</h3>
+              <p className="mt-2 leading-relaxed text-muted-foreground">{f.texto}</p>
+              {f.itens.length > 0 ? (
+                <ul className="mt-4 space-y-2 text-sm">
+                  {f.itens.map((i) => (
+                    <li key={i} className="flex gap-3 leading-relaxed">
+                      <span aria-hidden className="font-serif text-primary">
+                        ✦
+                      </span>
+                      <span>{i}</span>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
             </li>
           ))}
         </ol>
 
-        <div className="mt-16 grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-7">
-            <h3 className="text-2xl font-medium">Principais resultados</h3>
-            <ul className="mt-5 space-y-4">
-              {t.resultados.map((r) => (
-                <li key={r} className="flex gap-4 border-b border-border pb-4">
-                  <span className="font-serif text-xl text-primary">✦</span>
-                  <span className="leading-relaxed">{r}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="lg:col-span-5">
-            <div className="rounded-sm bg-ink p-8 text-ink-foreground">
-              <p className="kicker opacity-75">Conclusão</p>
-              <p className="mt-3 font-serif text-lg leading-relaxed">{t.conclusao}</p>
-            </div>
-            <h4 className="kicker mt-8 text-muted-foreground">Referências</h4>
-            <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
-              {t.referencias.map((r) => (
-                <li key={r}>{r}</li>
-              ))}
-            </ul>
-          </div>
+        <div className="mt-16 rounded-sm bg-ink p-8 text-ink-foreground">
+          <p className="kicker opacity-75">Subtema do meu grupo</p>
+          <p className="mt-3 max-w-4xl font-serif text-2xl italic leading-snug">{t.subtema}</p>
+          <p className="mt-4 kicker opacity-75">{t.grupo}</p>
+        </div>
+
+        <div className="mt-12 rounded-sm bg-secondary p-8">
+          <p className="kicker text-secondary-foreground">Referência</p>
+          <p className="mt-3 max-w-3xl leading-relaxed text-secondary-foreground">{t.referencia}</p>
+          <a
+            href={t.pdf}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-5 inline-flex items-center gap-2 rounded-sm bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-deep"
+          >
+            Ler o estudo (PDF) →
+          </a>
         </div>
       </SectionBody>
+
       <SectionPager path="/trabalho-pesquisa" />
     </>
   );
