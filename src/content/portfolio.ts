@@ -560,7 +560,7 @@ export const trabalhoGrupo = {
       "Na minha perspetiva, a integração não deve significar a perda ou o abandono de características culturais próprias. O contacto entre culturas deve permitir a aprendizagem e a adaptação mútua, mas também o reconhecimento de que os nossos próprios códigos e comportamentos não são universais. Por isso, é importante evitar julgamentos baseados apenas naquilo que consideramos habitual ou correto.",
     ],
     fecho:
-      "Integrar não passar por criar condições para que diferentes culturas possam coexistir, dialogar e aprender umas com as outras.",
+      "Integrar passa por criar condições para que diferentes culturas possam coexistir, dialogar e aprender umas com as outras.",
   },
   notasMetodologia: {
     titulo: "Notas sobre a metodologia",

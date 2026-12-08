@@ -32,3 +32,4 @@
 - [x] Letra do subtema igual à das perguntas do guião
 - [x] Reflexão de Sam & Berry (Leitura 2) adicionada às Leituras
 - [x] Reflexão crítica e notas sobre a metodologia adicionadas ao final do Trabalho de Grupo
+- [x] Frase final do Trabalho de Grupo corrigida para «Integrar passa por criar condições…»
