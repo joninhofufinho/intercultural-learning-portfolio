@@ -28,3 +28,4 @@
 - [x] Estudo de Caetano & Mira (2012) movido da página Trabalho de Pesquisa para a página Trabalho de Grupo
 - [x] Subtema do meu grupo movido para debaixo da 2.ª fase na página Trabalho de Pesquisa
 - [x] Guião de entrevista transcrevido da imagem e colocado debaixo da 3.ª fase na página Trabalho de Pesquisa
+- [x] Blocos do guião de entrevista e do subtema passados para azul-céu

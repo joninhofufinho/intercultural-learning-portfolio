@@ -103,7 +103,7 @@ function TrabalhoPesquisa() {
           ))}
         </ol>
 
-        <div className="mt-6 rounded-sm bg-ink p-8 text-ink-foreground">
+        <div className="mt-6 rounded-sm bg-secondary p-8 text-secondary-foreground">
           <p className="kicker opacity-75">Subtema do meu grupo</p>
           <p className="mt-3 max-w-4xl font-serif text-2xl italic leading-snug">{t.subtema}</p>
           <p className="mt-4 kicker opacity-75">{t.grupo}</p>
@@ -117,7 +117,7 @@ function TrabalhoPesquisa() {
 
         <section
           aria-labelledby="guiao-entrevista"
-          className="mt-6 rounded-sm border-l-2 border-primary bg-card p-8 shadow-paper"
+          className="mt-6 rounded-sm border-l-2 border-primary bg-secondary p-8 text-secondary-foreground shadow-paper"
         >
           <p id="guiao-entrevista" className="kicker text-primary">
             {t.guiao.titulo}
