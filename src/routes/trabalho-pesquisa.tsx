@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { trabalhoPesquisa as t } from "@/content/portfolio";
+import { trabalhoPesquisa as t, type FasePesquisa } from "@/content/portfolio";
 import { SectionBody, SectionHero, SectionPager, sectionHead } from "@/components/site/SectionLayout";
 
 export const Route = createFileRoute("/trabalho-pesquisa")({
@@ -10,6 +10,28 @@ export const Route = createFileRoute("/trabalho-pesquisa")({
     ),
   component: TrabalhoPesquisa,
 });
+
+function FaseCard({ f }: { f: FasePesquisa }) {
+  return (
+    <li className="h-fit rounded-sm bg-card p-6 shadow-paper">
+      <p className="kicker text-primary">{f.numero}</p>
+      <h3 className="mt-2 text-xl font-medium">{f.titulo}</h3>
+      <p className="mt-2 leading-relaxed text-muted-foreground">{f.texto}</p>
+      {f.itens.length > 0 ? (
+        <ul className="mt-4 space-y-2 text-sm">
+          {f.itens.map((i) => (
+            <li key={i} className="flex gap-3 leading-relaxed">
+              <span aria-hidden className="font-serif text-primary">
+                ✦
+              </span>
+              <span>{i}</span>
+            </li>
+          ))}
+        </ul>
+      ) : null}
+    </li>
+  );
+}
 
 function TrabalhoPesquisa() {
   return (
@@ -74,34 +96,24 @@ function TrabalhoPesquisa() {
         </div>
 
         <h2 className="mt-14 text-4xl font-medium">Fases do trabalho</h2>
+
         <ol className="mt-6 grid gap-6 md:grid-cols-2">
-          {t.fases.map((f) => (
-            <li key={f.numero} className="h-fit rounded-sm bg-card p-6 shadow-paper">
-              <p className="kicker text-primary">{f.numero}</p>
-              <h3 className="mt-2 text-xl font-medium">{f.titulo}</h3>
-              <p className="mt-2 leading-relaxed text-muted-foreground">{f.texto}</p>
-              {f.itens.length > 0 ? (
-                <ul className="mt-4 space-y-2 text-sm">
-                  {f.itens.map((i) => (
-                    <li key={i} className="flex gap-3 leading-relaxed">
-                      <span aria-hidden className="font-serif text-primary">
-                        ✦
-                      </span>
-                      <span>{i}</span>
-                    </li>
-                  ))}
-                </ul>
-              ) : null}
-            </li>
+          {t.fases.slice(0, 2).map((f) => (
+            <FaseCard key={f.numero} f={f} />
           ))}
         </ol>
 
-        <div className="mt-16 rounded-sm bg-ink p-8 text-ink-foreground">
+        <div className="mt-6 rounded-sm bg-ink p-8 text-ink-foreground">
           <p className="kicker opacity-75">Subtema do meu grupo</p>
           <p className="mt-3 max-w-4xl font-serif text-2xl italic leading-snug">{t.subtema}</p>
           <p className="mt-4 kicker opacity-75">{t.grupo}</p>
         </div>
 
+        <ol className="mt-6 grid gap-6 md:grid-cols-2">
+          {t.fases.slice(2).map((f) => (
+            <FaseCard key={f.numero} f={f} />
+          ))}
+        </ol>
       </SectionBody>
 
       <SectionPager path="/trabalho-pesquisa" />
