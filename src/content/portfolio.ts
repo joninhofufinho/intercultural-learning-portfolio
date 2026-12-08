@@ -464,6 +464,24 @@ export const trabalhoPesquisa = {
       itens: [],
     },
   ] as FasePesquisa[],
+  guiao: {
+    titulo: "Guião de entrevista",
+    perguntas: [
+      "Qual a sua perceção no que respeita a questões de interculturalidade e inclusão no IE-ULisboa?",
+      "Pode relatar experiências positivas vividas por si, ou observadas, que associa a essa interculturalidade e inclusão?",
+      "Que problemas, barreiras, dificuldades, tensões relativas à interculturalidade e inclusão identifica no IE-ULisboa?",
+      "Pode relatar experiências vividas por si, ou observadas, que associa a essas barreiras?",
+      "Como analisa a presença/ausência de diversidade de saberes mobilizados a nível curricular e extracurricular — aulas e extra-aulas — tendo em conta a sua origem cultural?",
+      "O que pensa que poderia ser realizado para maior desenvolvimento da interculturalidade e inclusão?",
+    ],
+    subtema: "Subtema: pertença no Instituto",
+    exemplos: [
+      "Houve alguma iniciativa de acolhimento (como mentorias, sessões de boas-vindas ou atividades de grupo) que tenha feito diferença para si?",
+      "Sente que sabia a quem recorrer quando tinha dúvidas práticas ou académicas nos primeiros dias?",
+      "Que momento ou gesto o/a fez sentir mais (ou menos) bem-vindo/a?",
+      "O que sentiu que faltou nesse período inicial para se sentir parte da comunidade IE-ULisboa?",
+    ],
+  },
 };
 
 export const trabalhoGrupo = {

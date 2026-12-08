@@ -110,7 +110,45 @@ function TrabalhoPesquisa() {
         </div>
 
         <ol className="mt-6 grid gap-6 md:grid-cols-2">
-          {t.fases.slice(2).map((f) => (
+          {t.fases.slice(2, 3).map((f) => (
+            <FaseCard key={f.numero} f={f} />
+          ))}
+        </ol>
+
+        <section
+          aria-labelledby="guiao-entrevista"
+          className="mt-6 rounded-sm border-l-2 border-primary bg-card p-8 shadow-paper"
+        >
+          <p id="guiao-entrevista" className="kicker text-primary">
+            {t.guiao.titulo}
+          </p>
+          <ol className="mt-4 space-y-4">
+            {t.guiao.perguntas.map((p, i) => (
+              <li key={p} className="flex gap-4 leading-relaxed">
+                <span aria-hidden className="font-serif text-xl text-primary">
+                  {i + 1}.
+                </span>
+                <span>{p}</span>
+              </li>
+            ))}
+          </ol>
+
+          <p className="kicker mt-8 text-muted-foreground">{t.guiao.subtema}</p>
+          <p className="mt-3 text-sm text-muted-foreground">Exemplos:</p>
+          <ul className="mt-3 space-y-3">
+            {t.guiao.exemplos.map((e) => (
+              <li key={e} className="flex gap-3 leading-relaxed">
+                <span aria-hidden className="font-serif text-primary">
+                  ✦
+                </span>
+                <span>{e}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <ol className="mt-6 grid gap-6 md:grid-cols-2">
+          {t.fases.slice(3).map((f) => (
             <FaseCard key={f.numero} f={f} />
           ))}
         </ol>
