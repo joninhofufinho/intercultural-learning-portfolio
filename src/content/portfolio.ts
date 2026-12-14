@@ -61,6 +61,7 @@ export type SectionPath =
   | "/trabalho-pares"
   | "/trabalho-pesquisa"
   | "/trabalho-grupo"
+  | "/outras-atividades"
   | "/reflexao";
 
 export const sections: {
@@ -94,8 +95,14 @@ export const sections: {
     resumo: "Estudo de caso sobre comunicação não-verbal e integração de imigrantes numa perspetiva de multiculturalidade.",
   },
   {
-    to: "/reflexao",
+    to: "/outras-atividades",
     numero: "05",
+    titulo: "Outras Atividades",
+    resumo: "Outras atividades desenvolvidas ao longo da unidade curricular.",
+  },
+  {
+    to: "/reflexao",
+    numero: "06",
     titulo: "Reflexão",
     resumo: "Balanço pessoal do percurso, aprendizagens e desafios futuros.",
   },

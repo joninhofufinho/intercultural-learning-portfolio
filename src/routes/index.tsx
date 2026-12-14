@@ -104,7 +104,7 @@ function FolhaDeRosto() {
       <section className="mx-auto mt-24 max-w-6xl px-5 sm:px-8" aria-labelledby="indice">
         <div className="flex items-end justify-between border-b-2 border-foreground pb-3">
           <h2 id="indice" className="text-3xl font-medium sm:text-4xl">Índice</h2>
-          <span className="kicker text-muted-foreground">5 secções</span>
+          <span className="kicker text-muted-foreground">6 secções</span>
         </div>
 
         <ul className="mt-10 divide-y divide-border">

@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as LeiturasRouteImport } from './routes/leituras'
+import { Route as OutrasAtividadesRouteImport } from './routes/outras-atividades'
 import { Route as ReflexaoRouteImport } from './routes/reflexao'
 import { Route as TrabalhoGrupoRouteImport } from './routes/trabalho-grupo'
 import { Route as TrabalhoParesRouteImport } from './routes/trabalho-pares'
@@ -24,6 +25,11 @@ const IndexRoute = IndexRouteImport.update({
 const LeiturasRoute = LeiturasRouteImport.update({
   id: '/leituras',
   path: '/leituras',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OutrasAtividadesRoute = OutrasAtividadesRouteImport.update({
+  id: '/outras-atividades',
+  path: '/outras-atividades',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ReflexaoRoute = ReflexaoRouteImport.update({
@@ -50,6 +56,7 @@ const TrabalhoPesquisaRoute = TrabalhoPesquisaRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/leituras': typeof LeiturasRoute
+  '/outras-atividades': typeof OutrasAtividadesRoute
   '/reflexao': typeof ReflexaoRoute
   '/trabalho-grupo': typeof TrabalhoGrupoRoute
   '/trabalho-pares': typeof TrabalhoParesRoute
@@ -58,6 +65,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/leituras': typeof LeiturasRoute
+  '/outras-atividades': typeof OutrasAtividadesRoute
   '/reflexao': typeof ReflexaoRoute
   '/trabalho-grupo': typeof TrabalhoGrupoRoute
   '/trabalho-pares': typeof TrabalhoParesRoute
@@ -67,6 +75,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/leituras': typeof LeiturasRoute
+  '/outras-atividades': typeof OutrasAtividadesRoute
   '/reflexao': typeof ReflexaoRoute
   '/trabalho-grupo': typeof TrabalhoGrupoRoute
   '/trabalho-pares': typeof TrabalhoParesRoute
@@ -77,6 +86,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/leituras'
+    | '/outras-atividades'
     | '/reflexao'
     | '/trabalho-grupo'
     | '/trabalho-pares'
@@ -85,6 +95,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/leituras'
+    | '/outras-atividades'
     | '/reflexao'
     | '/trabalho-grupo'
     | '/trabalho-pares'
@@ -93,6 +104,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/leituras'
+    | '/outras-atividades'
     | '/reflexao'
     | '/trabalho-grupo'
     | '/trabalho-pares'
@@ -102,6 +114,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   LeiturasRoute: typeof LeiturasRoute
+  OutrasAtividadesRoute: typeof OutrasAtividadesRoute
   ReflexaoRoute: typeof ReflexaoRoute
   TrabalhoGrupoRoute: typeof TrabalhoGrupoRoute
   TrabalhoParesRoute: typeof TrabalhoParesRoute
@@ -122,6 +135,13 @@ declare module '@tanstack/react-router' {
       path: '/leituras'
       fullPath: '/leituras'
       preLoaderRoute: typeof LeiturasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/outras-atividades': {
+      id: '/outras-atividades'
+      path: '/outras-atividades'
+      fullPath: '/outras-atividades'
+      preLoaderRoute: typeof OutrasAtividadesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/reflexao': {
@@ -158,6 +178,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   LeiturasRoute: LeiturasRoute,
+  OutrasAtividadesRoute: OutrasAtividadesRoute,
   ReflexaoRoute: ReflexaoRoute,
   TrabalhoGrupoRoute: TrabalhoGrupoRoute,
   TrabalhoParesRoute: TrabalhoParesRoute,
