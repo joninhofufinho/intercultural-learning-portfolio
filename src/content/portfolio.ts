@@ -600,3 +600,48 @@ export const reflexao = {
   futuro:
     "Quero levar para o estágio o hábito de perguntar, antes de cada atividade: de quem é esta história? Quem fica de fora? Como posso abrir espaço para outras vozes?",
 };
+
+export const outrasAtividades = {
+  posicionamento: {
+    titulo: "Reflexão sobre posicionamento de privilégio e opressão",
+    eu: "Joni Freitas, pessoa não binária trans e queer de 24 anos. Sou licenciado em Biorrecursos e encontro-me atualmente a frequentar o Mestrado em Educação e Formação. Nasci e cresci em Lisboa, sou branco e provenho de uma família de classe média-alta, o que me proporcionou condições de vida privilegiadas. Tive acesso a uma educação de qualidade e a diversas experiências, incluindo viagens. Vivo no Porto há cerca de cinco anos e sou sortudo por estar rodeado de pessoas que me apoiam, me amam e com quem posso ser verdadeiramente eu. Atualmente, trabalho como explicador e tutor de crianças entre os 10 e os 14 anos, uma experiência que me permite estar próximo de diferentes realidades e contribuir para o seu percurso educativo. Sou apaixonado pela arte drag e profundamente ligado à comunidade queer, sendo também ativista pelos direitos das pessoas trans e LGBTQIA+.",
+    blocos: [
+      {
+        mote: "na posição de privilégio como…",
+        texto: [
+          "“homem” branco europeu de classe média alta, com boas possibilidades económicas, habitação, alimentação, saúde e direitos básicos assegurados e com liberdade de expressão para ser quem sou no meu país de residência.",
+        ],
+      },
+      {
+        mote: "e percebendo-me na posição de desigualdade e injustiça em relação a…",
+        texto: [
+          "às pessoas cisgénero, sobretudo no que diz respeito ao reconhecimento da minha identidade de género, à discriminação e à necessidade constante de afirmar quem sou. Enquanto pessoa trans e não binária, vivo numa sociedade que continua a funcionar maioritariamente segundo uma lógica binária de género, onde as identidades que não correspondem às normas tradicionais são frequentemente questionadas, invisibilizadas ou desvalorizadas. Para não falar que a minha existência está em causa e é ilegal em vários países.",
+          "Também no acesso à saúde, encontro profissionais de saúde sem formação adequada sobre identidades trans e não binárias e no mercado de trabalho por sofrer discriminação nos processos de recrutamento pela maneira como me apresento.",
+          "Enquanto pessoa queer, também reconheço que vivo numa sociedade ainda profundamente marcada pela heteronormatividade e por expectativas tradicionais relativamente ao género, à sexualidade, às relações e à família. Por vezes, sinto que a minha existência desafia aquilo que é socialmente considerado normal ou esperado, o que pode colocar-me numa posição de maior exposição ao julgamento, à discriminação e à incompreensão.",
+          "E, em relação ao ambiente familiar instável durante a minha infância e à normalização da violência e agressividade como forma de amor pelo meu pai ao crescer.",
+        ],
+      },
+      {
+        mote: "consciente dessas dimensões e fatores estruturais e culturais, tais como…",
+        texto: [
+          "o racismo, o classismo, a heteronormatividade, a cisnormatividade, o patriarcado, a discriminação de género, a queerfobia e a desigualdade no acesso à educação, saúde, habitação e oportunidades profissionais. Reconheço que estas estruturas influenciam a forma como diferentes pessoas são tratadas, representadas e integradas na sociedade, criando privilégios para umas e barreiras para outras. Estou consciente de que as desigualdades não resultam apenas de experiências individuais, mas também de fatores estruturais e culturais profundamente enraizados na sociedade.",
+        ],
+      },
+      {
+        mote: "resisto/luto pela sua transformação através de…",
+        texto: [
+          "a participação em manifestações e iniciativas de ativismo pelos direitos humanos e das pessoas trans e queer, pela liberdade, pelos direitos das mulheres e da promoção de uma educação mais inclusiva e consciente junto das crianças com quem trabalho, e da minha própria formação, nomeadamente através da frequência do Mestrado em Educação e Formação. Procuro também desenvolver uma consciência crítica sobre a minha posição social, reconhecendo os privilégios de que beneficio e as desigualdades que atravessam a minha experiência.",
+          "E da minha própria existência!",
+        ],
+      },
+      {
+        mote: "junto com…",
+        texto: [
+          "a minha comunidade, associações, movimentos sociais e pessoas que lutam pela igualdade, pela inclusão e pelo reconhecimento da diversidade.",
+        ],
+      },
+    ],
+    fecho:
+      "Acredito que reconhecer os meus privilégios económicos, sociais e raciais também implica reconhecer as situações em que sou alvo de discriminação e compreender que outras pessoas podem enfrentar formas de desigualdade ainda mais profundas, resultantes de diferentes fatores, como a origem étnica, a classe social, a identidade de género, a orientação sexual ou a deficiência.",
+  },
+};
