@@ -10,6 +10,8 @@ import candauArtigoAsset from "@/assets/candau-2020-artigo.png.asset.json";
 import caetanoRevistaAsset from "@/assets/caetano-2024-revista.png.asset.json";
 import caetanoMiraAsset from "@/assets/caetano-mira-2012.pdf.asset.json";
 import sinopseParesAsset from "@/assets/sinopse-trabalho-pares.pdf.asset.json";
+import colagemPos1Asset from "@/assets/colagem-posicionamento-1.jpg.asset.json";
+import colagemPos2Asset from "@/assets/colagem-posicionamento-2.jpg.asset.json";
 import sinteseEstranhamentoAsset from "@/assets/reflexao-e-sintese-estrancamento.pdf.asset.json";
 
 
@@ -603,6 +605,15 @@ export const reflexao = {
 
 export const outrasAtividades = {
   posicionamento: {
+    mapeamento: {
+      titulo: "Mapeamento da minha posição e das colegas",
+      texto:
+        "Elaboração de uma colagem que espelhe a minha posição e apresentação à turma, ligando-a com as colagens das colegas.",
+      imagens: [
+        { src: colagemPos1Asset.url, largura: 1600, altura: 1200 },
+        { src: colagemPos2Asset.url, largura: 1080, altura: 1920 },
+      ],
+    },
     titulo: "Reflexão sobre posicionamento de privilégio e opressão",
     eu: "Joni Freitas, pessoa não binária trans e queer de 24 anos. Sou licenciado em Biorrecursos e encontro-me atualmente a frequentar o Mestrado em Educação e Formação. Nasci e cresci em Lisboa, sou branco e provenho de uma família de classe média-alta, o que me proporcionou condições de vida privilegiadas. Tive acesso a uma educação de qualidade e a diversas experiências, incluindo viagens. Vivo no Porto há cerca de cinco anos e sou sortudo por estar rodeado de pessoas que me apoiam, me amam e com quem posso ser verdadeiramente eu. Atualmente, trabalho como explicador e tutor de crianças entre os 10 e os 14 anos, uma experiência que me permite estar próximo de diferentes realidades e contribuir para o seu percurso educativo. Sou apaixonado pela arte drag e profundamente ligado à comunidade queer, sendo também ativista pelos direitos das pessoas trans e LGBTQIA+.",
     blocos: [
