@@ -74,6 +74,7 @@ function OutrasAtividades() {
               />
             ))}
           </div>
+          <p className="mt-6 max-w-3xl text-lg leading-relaxed">{p.mapeamento.reflexaoPartilha}</p>
         </section>
       </SectionBody>
       <SectionPager path="/outras-atividades" />
