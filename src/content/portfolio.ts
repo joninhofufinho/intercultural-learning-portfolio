@@ -614,7 +614,7 @@ export const outrasAtividades = {
         largura: 1230,
         altura: 1103,
         texto: [
-          "Esta colagem representa a minha posição no mundo. Nela estão presentes a minha experiência enquanto pessoa trans e queer, que pertence a uma minoria muitas vezes invisibilizada e discriminada. O símbolo trans sobre a flor e a expressão «fiar e a desfiar» lembram que a identidade não é fixa: vai-se construindo, desfazendo e voltando a construir ao longo da vida.",
+          "Esta colagem representa a minha posição no mundo. Nela está presente a minha experiência enquanto pessoa trans e queer, que pertence a uma minoria muitas vezes invisibilizada e discriminada. O símbolo trans sobre a flor e a expressão «fiar e a desfiar» lembram que a identidade não é fixa: vai-se construindo, desfazendo e voltando a construir ao longo da vida.",
           "A rede que atravessa a colagem simboliza a minha rede de apoio — as pessoas que me amam, me aceitam e com quem posso ser verdadeiramente eu — e que considero o meu maior privilégio. Os grafitis e as cores intensas representam a resistência e a luta da comunidade trans e LGBTQIA+, da qual faço parte. Por fim, os óculos com a espiral dourada simbolizam o olhar com que vejo o mundo ao meu redor: um olhar moldado por estas experiências, mais atento às desigualdades, às diferenças e às pessoas que ficam à margem.",
         ],
       },
