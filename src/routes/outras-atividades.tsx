@@ -36,6 +36,21 @@ function OutrasAtividades() {
         <section aria-labelledby="mapeamento" className="mt-16 border-t-2 border-foreground pt-10">
           <h3 id="mapeamento" className="text-3xl font-medium">{p.mapeamento.titulo}</h3>
           <p className="mt-4 max-w-3xl text-lg leading-relaxed">{p.mapeamento.texto}</p>
+          <div className="mt-8 grid items-start gap-8 md:grid-cols-[3fr_2fr]">
+            <img
+              src={p.mapeamento.colagemPessoal.src}
+              alt="Colagem de Joni sobre a sua posição: rosto drag, rede, grafitis, símbolo trans sobre uma flor e óculos"
+              width={p.mapeamento.colagemPessoal.largura}
+              height={p.mapeamento.colagemPessoal.altura}
+              loading="lazy"
+              className="w-full rounded-sm object-cover shadow-paper"
+            />
+            <div className="space-y-4 text-lg leading-relaxed">
+              {p.mapeamento.colagemPessoal.texto.map((t) => (
+                <p key={t}>{t}</p>
+              ))}
+            </div>
+          </div>
           <div className="mt-8 grid items-start gap-6 md:grid-cols-[3fr_2fr]">
             {p.mapeamento.imagens.map((img, i) => (
               <img

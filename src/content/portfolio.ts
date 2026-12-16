@@ -11,6 +11,7 @@ import caetanoRevistaAsset from "@/assets/caetano-2024-revista.png.asset.json";
 import caetanoMiraAsset from "@/assets/caetano-mira-2012.pdf.asset.json";
 import sinopseParesAsset from "@/assets/sinopse-trabalho-pares.pdf.asset.json";
 import colagemPos1Asset from "@/assets/colagem-posicionamento-1.jpg.asset.json";
+import colagemJoniAsset from "@/assets/colagem-posicionamento-joni.jpg.asset.json";
 import sinteseEstranhamentoAsset from "@/assets/reflexao-e-sintese-estrancamento.pdf.asset.json";
 
 
@@ -608,6 +609,15 @@ export const outrasAtividades = {
       titulo: "Mapeamento da minha posição e das colegas",
       texto:
         "Elaboração de uma colagem que espelhe a minha posição e apresentação à turma, ligando-a com as colagens das colegas.",
+      colagemPessoal: {
+        src: colagemJoniAsset.url,
+        largura: 1230,
+        altura: 1103,
+        texto: [
+          "Esta colagem representa a minha posição no mundo. Nela estão presentes a minha experiência enquanto pessoa trans e queer, que pertence a uma minoria muitas vezes invisibilizada e discriminada, e a cultura drag, que para mim é uma forma de expressão, de liberdade e de afirmação de identidade. O símbolo trans sobre a flor e a expressão «fiar e a desfiar» lembram que a identidade não é fixa: vai-se construindo, desfazendo e voltando a construir ao longo da vida.",
+          "A rede que atravessa a colagem simboliza a minha rede de apoio — as pessoas que me amam, me aceitam e com quem posso ser verdadeiramente eu — e que considero o meu maior privilégio. Os grafitis e as cores intensas representam a resistência e a luta da comunidade trans e LGBTQIA+, da qual faço parte. Por fim, os óculos com a espiral dourada simbolizam o olhar com que vejo o mundo ao meu redor: um olhar moldado por estas experiências, mais atento às desigualdades, às diferenças e às pessoas que ficam à margem.",
+        ],
+      },
       imagens: [
         { src: colagemPos1Asset.url, largura: 1600, altura: 1200 },
       ],
