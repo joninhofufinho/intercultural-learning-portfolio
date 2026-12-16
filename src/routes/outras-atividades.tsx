@@ -36,6 +36,16 @@ function OutrasAtividades() {
         <section aria-labelledby="mapeamento" className="mt-16 border-t-2 border-foreground pt-10">
           <h3 id="mapeamento" className="text-3xl font-medium">{p.mapeamento.titulo}</h3>
           <p className="mt-4 max-w-3xl text-lg leading-relaxed">{p.mapeamento.texto}</p>
+          <div className="mt-6 max-w-3xl border-l-2 border-primary bg-card p-6 shadow-paper">
+            <h4 className="kicker text-primary">{p.mapeamento.leituraApoio.titulo}</h4>
+            <p className="mt-3 leading-relaxed">{p.mapeamento.leituraApoio.referencia}</p>
+            <a href={p.mapeamento.leituraApoio.doi} target="_blank" rel="noopener noreferrer" className="mt-2 block break-all text-primary underline underline-offset-4">
+              {p.mapeamento.leituraApoio.doi}
+            </a>
+            <a href={p.mapeamento.leituraApoio.pdf} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex rounded-sm bg-primary px-5 py-3 font-semibold text-primary-foreground">
+              {p.mapeamento.leituraApoio.botao}
+            </a>
+          </div>
           <div className="mt-8 grid items-start gap-8 md:grid-cols-[3fr_2fr]">
             <img
               src={p.mapeamento.colagemPessoal.src}

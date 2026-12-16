@@ -13,6 +13,7 @@ import sinopseParesAsset from "@/assets/sinopse-trabalho-pares.pdf.asset.json";
 import colagemPos1Asset from "@/assets/colagem-posicionamento-1.jpg.asset.json";
 import colagemJoniAsset from "@/assets/colagem-posicionamento-joni.jpg.asset.json";
 import sinteseEstranhamentoAsset from "@/assets/reflexao-e-sintese-estrancamento.pdf.asset.json";
+import caetano2026Asset from "@/assets/caetano-et-al-2026.pdf.asset.json";
 
 
 export const info = {
@@ -609,6 +610,13 @@ export const outrasAtividades = {
       titulo: "Mapeamento da minha posição e das colegas",
       texto:
         "Elaboração de uma colagem que espelhe a minha posição e apresentação à turma, ligando-a com as colagens das colegas.",
+      leituraApoio: {
+        titulo: "Leitura de apoio",
+        referencia: "Caetano, A. P., Gmaf, A., Pereira, C., Rodrigues, I., Inverneiro, M., Siegmund, S., & Sambé, V. R. (2026). Educação intercultural crítica no ensino superior – cruzando narrativas na primeira pessoa. Comparative Cultural Studies: European and Latin American Perspectives, 22, 1–29.",
+        doi: "https://doi.org/10.46661/CCSELAP-13170",
+        pdf: caetano2026Asset.url,
+        botao: "Ler",
+      },
       colagemPessoal: {
         src: colagemJoniAsset.url,
         largura: 1230,
