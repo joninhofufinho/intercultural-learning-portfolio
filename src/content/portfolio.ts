@@ -11,7 +11,6 @@ import caetanoRevistaAsset from "@/assets/caetano-2024-revista.png.asset.json";
 import caetanoMiraAsset from "@/assets/caetano-mira-2012.pdf.asset.json";
 import sinopseParesAsset from "@/assets/sinopse-trabalho-pares.pdf.asset.json";
 import colagemPos1Asset from "@/assets/colagem-posicionamento-1.jpg.asset.json";
-import colagemPos2Asset from "@/assets/colagem-posicionamento-2.jpg.asset.json";
 import sinteseEstranhamentoAsset from "@/assets/reflexao-e-sintese-estrancamento.pdf.asset.json";
 
 
@@ -293,7 +292,7 @@ export const leituras: Leitura[] = [
         {
           tipo: "p",
           texto:
-            "A forma como os autores apresentam a integração, através de quatro estratégias de aculturação, pode transmitir a ideia de que os indivíduos têm liberdade para escolher como pretendem relacionar-se com a sociedade de acolhimento. No entanto, esta escolha nem sempre depende da sua vontade, uma vez que existem fatores externos que podem dificultar esse processo, como o racismo, a discriminação, as desigualdades económicas e as próprias políticas migratórias. É também importante considerar que nem todas as sociedades acolhem a diversidade cultural da mesma forma. Por exemplo, o Canadá apresenta uma política de multiculturalismo que procura valorizar as diferentes culturas, enquanto o Japão tem uma sociedade tradicionalmente mais homogénea, onde a adaptação aos costumes e normas culturais dominantes tende a ser mais valorizada.",
+            "A forma como os autores apresentam a integração, através de quatro estratégias de aculturação, pode transmite a ideia de que os indivíduos têm liberdade para escolher como pretendem relacionar-se com a sociedade de acolhimento. No entanto, esta escolha nem sempre depende da sua vontade, uma vez que existem fatores externos que podem dificultar esse processo, como o racismo, a discriminação, as desigualdades económicas e as próprias políticas migratórias. É também importante considerar que nem todas as sociedades acolhem a diversidade cultural da mesma forma. Por exemplo, o Canadá apresenta uma política de multiculturalismo que procura valorizar as diferentes culturas, enquanto o Japão tem uma sociedade tradicionalmente mais homogénea, onde a adaptação aos costumes e normas culturais dominantes tende a ser mais valorizada.",
         },
         {
           tipo: "p",
@@ -611,7 +610,6 @@ export const outrasAtividades = {
         "Elaboração de uma colagem que espelhe a minha posição e apresentação à turma, ligando-a com as colagens das colegas.",
       imagens: [
         { src: colagemPos1Asset.url, largura: 1600, altura: 1200 },
-        { src: colagemPos2Asset.url, largura: 1080, altura: 1920 },
       ],
     },
     titulo: "Reflexão sobre posicionamento de privilégio e opressão",
