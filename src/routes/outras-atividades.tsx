@@ -112,17 +112,6 @@ function OutrasAtividades() {
               </ul>
             </section>
           </div>
-          <div className="mt-14">
-            <h3 className="text-3xl font-medium">{m.vertentes.titulo}</h3>
-            <div className="mt-6 grid gap-8 md:grid-cols-3">
-              {m.vertentes.itens.map((vertente) => (
-                <article key={vertente.titulo} className="border-t-2 border-primary pt-5">
-                  <h4 className="font-serif text-2xl text-primary">{vertente.titulo}</h4>
-                  <p className="mt-3 leading-relaxed">{vertente.texto}</p>
-                </article>
-              ))}
-            </div>
-          </div>
           <section aria-labelledby="mediacao-comunitaria" className="mt-14 border-t-2 border-foreground pt-10">
             <h3 id="mediacao-comunitaria" className="text-3xl font-medium">
               {m.comunitaria.titulo}
@@ -137,6 +126,17 @@ function OutrasAtividades() {
               ))}
             </div>
           </section>
+          <div className="mt-14">
+            <h3 className="text-3xl font-medium">{m.vertentes.titulo}</h3>
+            <div className="mt-6 grid gap-8 md:grid-cols-3">
+              {m.vertentes.itens.map((vertente) => (
+                <article key={vertente.titulo} className="border-t-2 border-primary pt-5">
+                  <h4 className="font-serif text-2xl text-primary">{vertente.titulo}</h4>
+                  <p className="mt-3 leading-relaxed">{vertente.texto}</p>
+                </article>
+              ))}
+            </div>
+          </div>
         </section>
       </SectionBody>
       <SectionPager path="/outras-atividades" />
