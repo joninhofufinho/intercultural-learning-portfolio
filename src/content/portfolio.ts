@@ -673,4 +673,50 @@ export const outrasAtividades = {
     fecho:
       "Acredito que reconhecer os meus privilégios económicos, sociais e raciais também implica reconhecer as situações em que sou alvo de discriminação e compreender que outras pessoas podem enfrentar formas de desigualdade ainda mais profundas, resultantes de diferentes fatores, como a origem étnica, a classe social, a identidade de género, a orientação sexual ou a deficiência.",
   },
+  mediacao: {
+    titulo: "Reflexões sobre mediação",
+    definicao: {
+      titulo: "O que é a mediação?",
+      texto:
+        "A mediação é um processo que procura facilitar a comunicação e a resolução de conflitos através da intervenção de uma terceira pessoa, um mediador. O seu papel é ajudar as partes a dialogar e a compreender os diferentes pontos de vista para chegar a um entendimento. A sua função não é decidir por elas, muito menos apresentar soluções que tenham de ser aceites; é, sim, acompanhar o processo para que os envolvidos encontrem uma solução sustentável para ambas as partes.",
+    },
+    objetivos: {
+      titulo: "Objetivos da mediação",
+      itens: [
+        "Prevenir e resolver conflitos.",
+        "Facilitar e melhorar a comunicação entre as partes.",
+        "Promover a compreensão e o respeito pelos diferentes pontos de vista.",
+        "Melhorar as relações interpessoais e a convivência.",
+        "Incentivar a autonomia.",
+        "Valorizar a diferença e promover o respeito pela diversidade cultural.",
+        "Combater preconceitos, estereótipos e situações de desigualdade.",
+        "Contribuir para uma sociedade mais inclusiva e coesa.",
+      ],
+    },
+    principios: {
+      titulo: "Princípios da mediação",
+      texto: "A mediação rege-se por alguns princípios fundamentais:",
+      itens: ["Imparcialidade", "Neutralidade", "Confidencialidade", "Voluntariedade", "Autonomia", "Participação ativa"],
+    },
+    vertentes: {
+      titulo: "Vertentes da mediação intercultural",
+      itens: [
+        {
+          titulo: "Preventiva",
+          texto:
+            "Procura facilitar a comunicação e a compreensão entre pessoas com diferentes referências culturais, evitando que as diferenças possam dar origem a conflitos.",
+        },
+        {
+          titulo: "Reabilitadora ou resolutiva",
+          texto:
+            "Atua quando o conflito já existe, procurando facilitar o diálogo e ajudar as partes a encontrar uma forma de o resolver.",
+        },
+        {
+          titulo: "Criativa",
+          texto:
+            "Procura ir além da resolução do conflito, promovendo novas formas de relacionamento, entendimento e convivência entre as partes.",
+        },
+      ],
+    },
+  },
 };

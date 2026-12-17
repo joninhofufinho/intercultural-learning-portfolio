@@ -9,6 +9,7 @@ export const Route = createFileRoute("/outras-atividades")({
 
 function OutrasAtividades() {
   const p = outrasAtividades.posicionamento;
+  const m = outrasAtividades.mediacao;
   return (
     <>
       <SectionHero path="/outras-atividades" imageAlt="" />
@@ -75,6 +76,53 @@ function OutrasAtividades() {
             ))}
           </div>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed">{p.mapeamento.reflexaoPartilha}</p>
+        </section>
+        <section aria-labelledby="mediacao" className="mt-20 border-t-2 border-foreground pt-10">
+          <h2 id="mediacao" className="max-w-4xl text-4xl font-medium leading-tight sm:text-5xl">
+            {m.titulo}
+          </h2>
+          <div className="mt-10 max-w-3xl">
+            <h3 className="font-serif text-2xl text-primary">{m.definicao.titulo}</h3>
+            <p className="mt-4 text-lg leading-relaxed">{m.definicao.texto}</p>
+          </div>
+          <div className="mt-12 grid gap-10 lg:grid-cols-[3fr_2fr]">
+            <section aria-labelledby="objetivos-mediacao">
+              <h3 id="objetivos-mediacao" className="text-3xl font-medium">
+                {m.objetivos.titulo}
+              </h3>
+              <ul className="mt-6 space-y-4 text-lg leading-relaxed">
+                {m.objetivos.itens.map((item) => (
+                  <li key={item} className="border-l-2 border-primary pl-4">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </section>
+            <section aria-labelledby="principios-mediacao" className="h-fit bg-secondary p-6 text-secondary-foreground">
+              <h3 id="principios-mediacao" className="text-3xl font-medium">
+                {m.principios.titulo}
+              </h3>
+              <p className="mt-4 leading-relaxed">{m.principios.texto}</p>
+              <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
+                {m.principios.itens.map((item) => (
+                  <li key={item} className="border-l-2 border-primary pl-4 font-serif text-xl">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          </div>
+          <div className="mt-14">
+            <h3 className="text-3xl font-medium">{m.vertentes.titulo}</h3>
+            <div className="mt-6 grid gap-8 md:grid-cols-3">
+              {m.vertentes.itens.map((vertente) => (
+                <article key={vertente.titulo} className="border-t-2 border-primary pt-5">
+                  <h4 className="font-serif text-2xl text-primary">{vertente.titulo}</h4>
+                  <p className="mt-3 leading-relaxed">{vertente.texto}</p>
+                </article>
+              ))}
+            </div>
+          </div>
         </section>
       </SectionBody>
       <SectionPager path="/outras-atividades" />
