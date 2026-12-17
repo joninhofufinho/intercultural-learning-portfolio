@@ -752,5 +752,20 @@ export const outrasAtividades = {
         },
       ],
     },
+    referencias: {
+      titulo: "Referências",
+      itens: [
+        {
+          texto:
+            "Dabaj, A. L. (2007). Retos en los contextos multiculturales: Competencias interculturales y resolución de conflictos. Fundación Secretariado Gitano.",
+          url: "https://www.gitanos.org/upload/67/13/1.4.0-FUN-ret_Retos_en_Contextos_Multiculturales.pdf",
+        },
+        {
+          texto:
+            "Freire, I., & Caetano, A. P. (2014). Mediação em contexto comunitário: Etnografia crítica de um caso. Devenir: Revista de Estudios Culturales y Regionales, 32, 41–58.",
+          url: "http://hdl.handle.net/10451/12311",
+        },
+      ],
+    },
   },
 };

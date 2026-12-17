@@ -137,6 +137,26 @@ function OutrasAtividades() {
               ))}
             </div>
           </div>
+          <section aria-labelledby="referencias-mediacao" className="mt-14">
+            <h3 id="referencias-mediacao" className="text-3xl font-medium">
+              {m.referencias.titulo}
+            </h3>
+            <ul className="mt-6 max-w-4xl space-y-6">
+              {m.referencias.itens.map((referencia) => (
+                <li key={referencia.url} className="border-l-2 border-primary pl-4 leading-relaxed">
+                  <p>{referencia.texto}</p>
+                  <a
+                    href={referencia.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-2 inline-block break-all text-primary underline underline-offset-4"
+                  >
+                    {referencia.url}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
         </section>
       </SectionBody>
       <SectionPager path="/outras-atividades" />
