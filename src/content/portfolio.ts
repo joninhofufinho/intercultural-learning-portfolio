@@ -699,7 +699,18 @@ export const outrasAtividades = {
     principios: {
       titulo: "Princípios da mediação",
       texto: "A mediação rege-se por alguns princípios fundamentais:",
-      itens: ["Imparcialidade", "Neutralidade", "Confidencialidade", "Voluntariedade", "Autonomia", "Participação ativa"],
+      itens: [
+        "Imparcialidade",
+        "Neutralidade",
+        "Confidencialidade",
+        "Voluntariedade",
+        "Autonomia",
+        "Participação ativa",
+        "Diálogo",
+        "Reconhecimento mútuo",
+        "Cooperação",
+        "Transformação social",
+      ],
     },
     vertentes: {
       titulo: "Vertentes da mediação intercultural",
