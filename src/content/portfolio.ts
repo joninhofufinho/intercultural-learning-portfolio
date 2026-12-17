@@ -732,5 +732,25 @@ export const outrasAtividades = {
         },
       ],
     },
+    comunitaria: {
+      titulo: "Mediação comunitária",
+      texto:
+        "A mediação comunitária procura fortalecer as relações dentro de uma comunidade ou entre diferentes comunidades.",
+      itens: [
+        {
+          titulo: "Mediação intercultural",
+          texto: "Promove o diálogo, o respeito e a compreensão entre pessoas de diferentes culturas.",
+        },
+        {
+          titulo: "Mediação linguística",
+          texto:
+            "Facilita a comunicação entre pessoas que falam línguas diferentes ou têm dificuldades em compreender-se.",
+        },
+        {
+          titulo: "Mediação de conflitos",
+          texto: "Ajuda pessoas ou grupos em conflito a dialogar e a encontrar soluções em conjunto.",
+        },
+      ],
+    },
   },
 };

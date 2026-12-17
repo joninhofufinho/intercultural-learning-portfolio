@@ -123,6 +123,20 @@ function OutrasAtividades() {
               ))}
             </div>
           </div>
+          <section aria-labelledby="mediacao-comunitaria" className="mt-14 border-t-2 border-foreground pt-10">
+            <h3 id="mediacao-comunitaria" className="text-3xl font-medium">
+              {m.comunitaria.titulo}
+            </h3>
+            <p className="mt-4 max-w-3xl text-lg leading-relaxed">{m.comunitaria.texto}</p>
+            <div className="mt-8 grid gap-8 md:grid-cols-3">
+              {m.comunitaria.itens.map((tipo) => (
+                <article key={tipo.titulo} className="border-t-2 border-primary pt-5">
+                  <h4 className="font-serif text-2xl text-primary">{tipo.titulo}</h4>
+                  <p className="mt-3 leading-relaxed">{tipo.texto}</p>
+                </article>
+              ))}
+            </div>
+          </section>
         </section>
       </SectionBody>
       <SectionPager path="/outras-atividades" />
